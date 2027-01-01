@@ -1,0 +1,3 @@
+year,tickets_issued,source_id,source_url,observed_at,measure_type,notes
+2024,2219312,SRC-007,https://concellodelugo.gal/es/noticias/2025-vuelve-batir-el-record-de-usuarios-en-el-autobus-urbano-con-2350924-billetes-expedidos,2027-01-01,tickets_issued,"Dato agregado anual; la fuente lo presenta como billetes expedidos, no necesariamente personas únicas ni viajes desglosados por línea."
+2025,2350924,SRC-007,https://concellodelugo.gal/es/noticias/2025-vuelve-batir-el-record-de-usuarios-en-el-autobus-urbano-con-2350924-billetes-expedidos,2027-01-01,tickets_issued,"Dato agregado anual; la fuente lo presenta como billetes expedidos, no necesariamente personas únicas ni viajes desglosados por línea."
