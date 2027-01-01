@@ -1,0 +1,1 @@
+observation_id,stop_id,line,direction,observed_at,scheduled_wait_min,actual_wait_min,frequency_min,fare_eur,boarding_count,alighting_count,source_id,source_url,notes
