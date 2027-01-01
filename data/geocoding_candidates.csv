@@ -1,0 +1,9 @@
+location_id,location_name_original,query_sent,latitude,longitude,display_name_returned,provider,retrieved_at,confidence,manual_review,notes
+PARK-001-01,Rúa Primavera,,,,,,,pending,yes,
+PARK-001-02,Rúa Lucas Ferro Caaveiro,,,,,,,pending,yes,
+PARK-001-03,Rúa Río Eo,,,,,,,pending,yes,
+PARK-001-04,Ronda Xosé Castiñeira,,,,,,,pending,yes,
+PARK-001-05,Avenida Vila Verde,,,,,,,pending,yes,
+PARK-001-06,Rúa Avutarda,,,,,,,pending,yes,
+PARK-001-07,Rúa Eloi Maquieira Arquitecto,,,,,,,pending,yes,
+PARK-001-08,Rúa San Xillao,,,,,,,pending,yes,
