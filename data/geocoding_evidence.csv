@@ -1,0 +1,3 @@
+location_id,location_name,latitude,longitude,provider,source_url,retrieved_at,confidence,manual_review,notes
+PARK-001-01,Rúa Primavera,43.01021,-7.54966,secondary_directory,https://noticiascelta.com/negocio/univoco-lugo,2027-01-01,low,yes,"Coordenada de un negocio en el número 21; no representa necesariamente la parcela del aparcamiento."
+PARK-001-04,Ronda Xosé Castiñeira,42.99857,-7.54963,secondary_directory,https://noticiascelta.com/negocio/gonzalez-y-varela-lugo,2027-01-01,low,yes,"Coordenada de un negocio en el número 32; no representa necesariamente la parcela del aparcamiento."
