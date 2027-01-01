@@ -1,0 +1,2 @@
+project_id,name,municipality,capacity_announced,status,locations_count,source_id,source_url,observed_at,notes
+PARK-001,Aparcamientos disuasorios municipales y privados,Lugo,293,announced,8,SRC-002,https://concellodelugo.gal/es/noticias/el-ayuntamiento-ofertara-293-nuevas-plazas-de-estacionamiento-en-aparcamientos-disuasorios,2027-01-01,"Cifra agregada anunciada por el Concello; no repartir entre ubicaciones hasta verificar el detalle de cada proyecto."
